@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+build/_edge_profile/
+build/_shots_*/
+build/smoke.html
+*.tmp
